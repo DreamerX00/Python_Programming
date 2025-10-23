@@ -1,0 +1,7 @@
+pygame==2.5.2
+python-chess==1.999
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+bcrypt==4.1.2
+pillow==10.1.0
+pygame-gui==0.6.9
